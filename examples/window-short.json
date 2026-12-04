@@ -1,0 +1,10 @@
+{
+  "batch": { "size": 500, "totalBatches": 10 },
+  "writeRate": 120,
+  "replicationLag": 1.0,
+  "ioBudget": { "maxIOPS": 120, "ioPerRow": 1 },
+  "deadline": { "remainingSeconds": 20 },
+  "jitter": { "enabled": false },
+  "replicaDrainRate": 100,
+  "failureEvents": []
+}

@@ -1,0 +1,12 @@
+{
+  "batch": { "size": 1000, "totalBatches": 8 },
+  "writeRate": 2000,
+  "replicationLag": 1.0,
+  "ioBudget": { "maxIOPS": 2000, "ioPerRow": 1 },
+  "deadline": { "remainingSeconds": 600 },
+  "jitter": { "enabled": false },
+  "replicaDrainRate": 1800,
+  "failureEvents": [
+    { "type": "lag_spike", "atRound": 3, "lagSeconds": 28, "message": "复制线程抖动导致延迟突增" }
+  ]
+}

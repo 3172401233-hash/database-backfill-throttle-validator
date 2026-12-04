@@ -1,0 +1,13 @@
+{
+  "batch": { "size": 800, "totalBatches": 6 },
+  "writeRate": 1500,
+  "replicationLag": 2.5,
+  "ioBudget": { "maxIOPS": 3000, "ioPerRow": 1 },
+  "deadline": { "remainingSeconds": 240 },
+  "jitter": { "enabled": true, "seed": 20261205, "amplitude": 0.15 },
+  "replicaDrainRate": 1300,
+  "failureEvents": [
+    { "type": "lag_spike", "atRound": 2, "deltaSeconds": 12, "message": "网络抖动叠加导致延迟抬升" },
+    { "type": "duplicate", "atRound": 5, "batchId": "B-0001" }
+  ]
+}

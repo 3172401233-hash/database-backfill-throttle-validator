@@ -1,0 +1,27 @@
+{
+  "name": "database-backfill-throttle-validator",
+  "version": "1.0.0",
+  "description": "Offline backfill rate limiter planner: per-round batch size / pause with replication lag jitter, failover, duplicate execution and deadline recovery plans. Does not connect to any database.",
+  "type": "module",
+  "main": "src/backfill-limiter.js",
+  "bin": {
+    "backfill-limit": "bin/backfill-limit.js"
+  },
+  "engines": {
+    "node": ">=24.16.0"
+  },
+  "scripts": {
+    "test": "node --test",
+    "demo": "node examples/demo.mjs",
+    "check": "node --check src/backfill-limiter.js && node --check bin/backfill-limit.js"
+  },
+  "keywords": [
+    "backfill",
+    "rate-limiter",
+    "replication-lag",
+    "failover",
+    "idempotency",
+    "node-test"
+  ],
+  "license": "MIT"
+}

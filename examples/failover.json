@@ -1,0 +1,13 @@
+{
+  "batch": { "size": 1000, "totalBatches": 6 },
+  "writeRate": 2000,
+  "replicationLag": 1.0,
+  "ioBudget": { "maxIOPS": 4000, "ioPerRow": 1 },
+  "deadline": { "remainingSeconds": 300 },
+  "jitter": { "enabled": false },
+  "replicaDrainRate": 1800,
+  "failureEvents": [
+    { "type": "failover", "atRound": 2, "downtimeSeconds": 15, "lagSecondsAfter": 10, "message": "主库故障，切换到新主" },
+    { "type": "duplicate", "atRound": 4, "batchId": "B-0002", "message": "调度器重试导致 B-0002 重复投递" }
+  ]
+}
